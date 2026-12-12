@@ -7,6 +7,7 @@
 #include <linux/time.h>
 #include <linux/pci.h>
 #include <asm/io.h>
+#include <asm/cpuid/api.h>
 
 #include "smu.h"
 
